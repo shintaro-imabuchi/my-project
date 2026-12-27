@@ -55,7 +55,9 @@ _JKC_SOURCE_NOTICE = (
 # utils.events.STATUS_LABELS（内部向けpages/03_events.pyが使う全7状態）より絞った
 # 3状態だけをフィルタ選択肢として出す。2026-10-09のユーザー方針により決定。
 _PUBLIC_STATUS_LABELS = ["申込期間中", "申込期間前", "申込期間未定"]
-_PUBLIC_DEFAULT_STATUS_LABELS = ["申込期間中", "申込期間前"]
+# 2026-12-27のユーザー方針により「申込期間未定」も初期選択に含める
+# （会場決定・新規登録など、申込期間が未発表のイベントも最初から見えるようにする）。
+_PUBLIC_DEFAULT_STATUS_LABELS = ["申込期間中", "申込期間前", "申込期間未定"]
 
 # 上記以外の状態（受付終了・結果が確定済みのイベント）は、一覧に出す意味が薄いため
 # 生成データ自体から除外する（MulmoClaude側のagility-eventsコレクションや
